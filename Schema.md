@@ -2,7 +2,7 @@
 | Column Name     | Data Type | Details               |
 |-----------------|-----------|-----------------------|
 | id              | Integer   | not null, primary key |
-| username        | String    | not null              |
+| username        | String    | not null              | 
 | password_digest | String    | not null              |
 | session_token   | String    | not null              |
 | first_name      | String    | not null              |
@@ -12,10 +12,10 @@
 | created_at      | Datetime  | not null              |
 | updated_at      | Datetime  | not null              |
 
-* index on username, unique: true
+* index on username, unique: true -- going to leave this as optional for now, not sure people will need to have usernames for something like this can always add in later 
 * index on session_token, unique: true
 * has_many credits
-* has_many personal_training
+* has_many personal_training 
 * has_many group_training_reservations
 * has_many group_trainings, through: group_training_reservations
 * has_many newsletters
